@@ -47,12 +47,13 @@ p{max-width:560px;margin:0;font-size:20px;line-height:1.5;color:var(--muted)}
 .steps .join{margin-top:8px}
 .gallery{width:100%;max-width:1100px;display:flex;flex-direction:column;align-items:center;gap:18px}
 .shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;width:100%;margin:0;padding:0;list-style:none}
+.shots li:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 8px)}
 .shots figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .shots a{display:block;line-height:0}
 .shots img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;image-rendering:pixelated}
 .shots a:hover img,.shots a:focus-visible img{filter:brightness(1.12)}
 .shots figcaption{padding:10px 12px;font-size:16px;color:var(--muted);text-align:left}
-@media (max-width:640px){.shots{grid-template-columns:1fr}}
+@media (max-width:640px){.shots{grid-template-columns:1fr}.shots li:last-child:nth-child(odd){width:100%}}
 footer{padding:24px 16px;text-align:center;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
 footer a{color:var(--accent)}footer a:hover{color:#D6F5B0}
 </style>
@@ -112,11 +113,12 @@ footer a{color:var(--accent)}footer a:hover{color:#D6F5B0}
 <section class="gallery" aria-labelledby="gal">
 <h2 id="gal">From the game</h2>
 <ul class="shots">
-<li><figure><a href="img/verdant-basin.jpg"><img src="img/verdant-basin-small.jpg" width="800" height="450" loading="lazy" alt="Verdant Basin: falling leaves and giant fungi."></a><figcaption>Verdant Basin: falling leaves and giant fungi.</figcaption></figure></li>
-<li><figure><a href="img/rime-shelf.jpg"><img src="img/rime-shelf-small.jpg" width="800" height="450" loading="lazy" alt="Rime Shelf: ice ledges, snow and the creatures that live on them."></a><figcaption>Rime Shelf: ice ledges, snow and the creatures that live on them.</figcaption></figure></li>
-<li><figure><a href="img/glass-dunes.jpg"><img src="img/glass-dunes-small.jpg" width="800" height="450" loading="lazy" alt="Glass Dunes: blowing sand and arches of wind-cut rock."></a><figcaption>Glass Dunes: blowing sand and arches of wind-cut rock.</figcaption></figure></li>
-<li><figure><a href="img/windward-steppe.jpg"><img src="img/windward-steppe-small.jpg" width="800" height="450" loading="lazy" alt="Windward Steppe: wide plains where the grazers roam."></a><figcaption>Windward Steppe: wide plains where the grazers roam.</figcaption></figure></li>
-<li><figure><a href="img/hub.jpg"><img src="img/hub-small.jpg" width="800" height="450" loading="lazy" alt="The hub: build your avatar part by part and wake your colonists."></a><figcaption>The hub: build your avatar part by part and wake your colonists.</figcaption></figure></li>
+<li><figure><a href="img/verdant-basin.jpg"><img src="img/verdant-basin-small.jpg" width="800" height="450" loading="lazy" alt="Verdant Basin: climb the giant mushroom caps of the fungal forest."></a><figcaption>Verdant Basin: climb the giant mushroom caps of the fungal forest.</figcaption></figure></li>
+<li><figure><a href="img/rime-shelf.jpg"><img src="img/rime-shelf-small.jpg" width="800" height="450" loading="lazy" alt="Rime Shelf: frozen cliffs, icicles and drifting snow."></a><figcaption>Rime Shelf: frozen cliffs, icicles and drifting snow.</figcaption></figure></li>
+<li><figure><a href="img/glass-dunes.jpg"><img src="img/glass-dunes-small.jpg" width="800" height="450" loading="lazy" alt="Glass Dunes: sandstone ledges under wind-cut arches."></a><figcaption>Glass Dunes: sandstone ledges under wind-cut arches.</figcaption></figure></li>
+<li><figure><a href="img/windward-steppe.jpg"><img src="img/windward-steppe-small.jpg" width="800" height="450" loading="lazy" alt="Windward Steppe: grassy rises where the grazers roam."></a><figcaption>Windward Steppe: grassy rises where the grazers roam.</figcaption></figure></li>
+<li><figure><a href="img/caves.jpg"><img src="img/caves-small.jpg" width="800" height="450" loading="lazy" alt="Below ground: every biome hides natural caves to explore."></a><figcaption>Below ground: every biome hides natural caves to explore.</figcaption></figure></li>
+<li><figure><a href="img/hub.jpg"><img src="img/hub-small.jpg" width="800" height="450" loading="lazy" alt="The hub: build your avatar part by part and run your colony."></a><figcaption>The hub: build your avatar part by part and run your colony.</figcaption></figure></li>
 <li><figure><a href="img/map.jpg"><img src="img/map-small.jpg" width="800" height="450" loading="lazy" alt="The planet map: fly the drop ship between biomes."></a><figcaption>The planet map: fly the drop ship between biomes.</figcaption></figure></li>
 </ul>
 <span class="small">Work-in-progress art from the current test build. Tap a picture to see it full size.</span>
