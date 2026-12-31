@@ -11,7 +11,7 @@
 <meta property="og:image" content="https://heirarchprotocol.com/terrorform/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@TerrorformHS">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 250 260'%3E%3Cpath d='M24,20 H216 V156 Q216,220 120,246 Q24,220 24,156 Z' fill='%231C2414' stroke='%238FD14F' stroke-width='16' stroke-linejoin='round'/%3E%3Cpath d='M74,164 A46,46 0 0 1 166,164 Z' fill='%23E9E4D4'/%3E%3Cpolygon points='222,2 250,22 136,146' fill='%23E0662B'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="/terrorform/img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Saira:wght@500;700&family=Saira+Stencil+One&family=Saira+Condensed:wght@500;700&display=swap" rel="stylesheet">
@@ -26,6 +26,7 @@ header a:hover,header a:focus-visible{color:#fff;text-decoration:underline}
 header b{font-weight:700}header span{color:#9FB2C8;font-weight:500}
 main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 16px;gap:28px}
 .badge{width:min(220px,50vw);height:auto}
+.wordmark{display:block;width:min(600px,88vw);height:auto}
 h1{margin:0;font-family:'Saira Stencil One',sans-serif;font-weight:400;font-size:clamp(44px,12vw,96px);line-height:1}
 .home{font-size:clamp(20px,5.4vw,42px);font-weight:700;letter-spacing:.6em;padding-left:.6em;color:var(--accent);margin-top:4px}
 .status{font-size:16px;letter-spacing:.3em;color:var(--text);text-transform:uppercase;border:1px solid var(--claw);padding:8px 18px;border-radius:999px}
@@ -66,28 +67,8 @@ footer a{color:var(--accent)}footer a:hover{color:#D6F5B0}
 </a>
 </header>
 <main>
-<svg class="badge" viewBox="0 0 250 260" role="img" aria-label="Terraform Homestead colony emblem, a dome and radio mast on an alien horizon, gouged by three claw marks">
-<path d="M24,20 H216 V156 Q216,220 120,246 Q24,220 24,156 Z" fill="#1C2414" stroke="#8FD14F" stroke-width="6" stroke-linejoin="round"/>
-<circle cx="70" cy="70" r="20" fill="#C9D7A8"/>
-<ellipse cx="70" cy="70" rx="32" ry="8" fill="none" stroke="#C9D7A8" stroke-width="3" transform="rotate(-18 70 70)"/>
-<path d="M30,176 Q120,140 210,176 L210,180 Q196,222 120,240 Q44,222 30,180 Z" fill="#2E3B1E"/>
-<path d="M84,160 A36,36 0 0 1 156,160 Z" fill="#E9E4D4"/>
-<rect x="112" y="142" width="16" height="18" rx="2" fill="#1C2414"/>
-<line x1="70" y1="160" x2="70" y2="112" stroke="#E9E4D4" stroke-width="4" stroke-linecap="round"/>
-<circle cx="70" cy="108" r="5" fill="#8FD14F"/>
-<text x="120" y="198" text-anchor="middle" font-family="'Saira Condensed', sans-serif" font-weight="700" font-size="21" letter-spacing="4" fill="#C9D7A8">TERRAFORM</text>
-<text x="120" y="218" text-anchor="middle" font-family="'Saira Condensed', sans-serif" font-weight="500" font-size="13" letter-spacing="5" fill="#C9D7A8">HOMESTEAD</text>
-<polygon points="228.8,6.6 243.2,17.4 148,130" fill="#E0662B"/>
-<polygon points="232,9 240,15 151,126" fill="#14170F"/>
-<polygon points="231.4,35.4 244.6,44.6 158,153" fill="#E0662B"/>
-<polygon points="234.3,37.4 241.7,42.6 161,149" fill="#14170F"/>
-<polygon points="231.4,65.5 244.6,74.5 170,171" fill="#E0662B"/>
-<polygon points="234.3,67.5 241.7,72.5 173,166" fill="#14170F"/>
-</svg>
-<div>
-<h1>TERRORFORM</h1>
-<div class="home">HOMESTEAD</div>
-</div>
+<img class="badge" src="/terrorform/img/badge.png" width="220" height="255" alt="Terraform Homestead colony badge: a dome and radio mast, struck by claw marks">
+<h1><img class="wordmark" src="/terrorform/img/wordmark.png" width="600" height="161" alt="Terrorform Homestead"></h1>
 <div class="status">Playtest now on iOS and Android</div>
 <p>The terraformers arrived centuries ahead of the colony ships. Evolution had a long head start. Wake your colonists, salvage what the planet left you, and build a home worth defending.</p>
 <section class="playtest" aria-labelledby="pt">
